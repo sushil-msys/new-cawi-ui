@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# new-cawi-ui
 
-## Getting Started
+A Next.js 16 UI prototype for the CAWi chat experience.
 
-First, run the development server:
+## Requirements
+
+- Node.js 20+ recommended
+- npm
+- Vercel CLI for deployment: `npm i -g vercel`
+
+## Install
+
+```bash
+npm install
+```
+
+## Run Locally
+
+Start the app with npm:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Or use the helper script:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+./run.sh
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+What `run.sh` does:
 
-## Learn More
+- changes into the project directory
+- installs dependencies if `node_modules` is missing
+- starts the Next.js dev server on `http://localhost:3000`
 
-To learn more about Next.js, take a look at the following resources:
+If the script is not executable, run:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+chmod +x run.sh
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Build
 
-## Deploy on Vercel
+```bash
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deploy
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deploy with the helper script:
+
+```bash
+./deploy.sh
+```
+
+What `deploy.sh` does:
+
+- changes into the project directory
+- runs `npm run build`
+- deploys to Vercel using `vercel --prod`
+
+If the script is not executable, run:
+
+```bash
+chmod +x deploy.sh
+```
+
+Before deploying, make sure:
+
+- you have installed the Vercel CLI
+- you are logged in with `vercel login`
+- the project is linked to the correct Vercel project
+
+## Scripts
+
+```bash
+npm run dev
+npm run build
+npm run start
+npm run lint
+```
+
+## Project Notes
+
+- App Router lives under `src/app`
+- main UI is in `src/components/ChatUI.tsx`
+- `/` and `/chat` currently render the same chat UI
