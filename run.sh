@@ -8,5 +8,5 @@ if [ ! -d "node_modules" ]; then
   npm install
 fi
 
-echo "Starting dev server at http://localhost:3000"
+echo "Starting Vite dev server at http://localhost:3000"
 npm run dev

@@ -1,1 +1,1 @@
-@AGENTS.md
+See `AGENTS.md` for the current project instructions.

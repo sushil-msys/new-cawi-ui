@@ -3,15 +3,14 @@
 @theme inline {
   --color-background: #000000;
   --color-foreground: #ffffff;
-  --color-gray-secondary: #AFAFB7;
-  --color-accent-purple: #7C3AED;
-  --color-accent-purple-light: #A78BFA;
-  --color-blur-cyan: #6FE6F6;
-  --color-blur-blue: #818CFF;
+  --color-gray-secondary: #afafb7;
+  --color-accent-purple: #7c3aed;
+  --color-accent-purple-light: #a78bfa;
+  --color-blur-cyan: #6fe6f6;
+  --color-blur-blue: #818cff;
   --color-border-subtle: rgba(255, 255, 255, 0.15);
   --color-card-bg: rgba(255, 255, 255, 0.04);
   --color-card-hover: rgba(255, 255, 255, 0.08);
-
   --font-sans: "Plus Jakarta Sans", sans-serif;
 }
 
@@ -24,12 +23,19 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
 html {
   background: #000000;
   color: #ffffff;
 }
 
 body {
+  margin: 0;
   background: #000000;
   color: #ffffff;
   font-family: "Plus Jakarta Sans", sans-serif;

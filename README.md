@@ -1,6 +1,6 @@
 # new-cawi-ui
 
-A Next.js 16 UI prototype for the CAWi chat experience.
+A React + Vite UI prototype for the CAWi chat experience.
 
 ## Requirements
 
@@ -32,7 +32,7 @@ What `run.sh` does:
 
 - changes into the project directory
 - installs dependencies if `node_modules` is missing
-- starts the Next.js dev server on `http://localhost:3000`
+- starts the Vite dev server on `http://localhost:3000`
 
 If the script is not executable, run:
 
@@ -57,7 +57,9 @@ Deploy with the helper script:
 What `deploy.sh` does:
 
 - changes into the project directory
+- installs dependencies if `node_modules` is missing
 - runs `npm run build`
+- checks that the Vercel CLI is installed
 - deploys to Vercel using `vercel --prod`
 
 If the script is not executable, run:
@@ -83,6 +85,7 @@ npm run lint
 
 ## Project Notes
 
-- App Router lives under `src/app`
+- app entrypoint is `src/main.tsx`
+- routes are defined in `src/App.tsx`
 - main UI is in `src/components/ChatUI.tsx`
 - `/` and `/chat` currently render the same chat UI
